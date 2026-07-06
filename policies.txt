@@ -1,0 +1,4 @@
+COMPANY CODING STANDARDS:
+1. Every function must include Python type hints for all parameters and return values.
+2. All cryptography operations must use secure, modern libraries (like cryptography or bcrypt). Legacy algorithms like MD5 or SHA1 are strictly forbidden.
+3. Every high-risk logic block (like encryption or file I/O) must be wrapped inside a try-except block to handle exceptions safely.
